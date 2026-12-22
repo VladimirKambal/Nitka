@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0D12">
+  <meta name="description" content="Nitka — спокойная лента дней: дела, ежедневные ритуалы и деньги в одном месте. Данные остаются на устройстве.">
+  <meta name="color-scheme" content="dark">
+  <title>Nitka — лента дня</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <div class="ambient" aria-hidden="true"></div>
+  <div id="app" class="app-shell"></div>
+
+  <nav id="bottom-nav" class="bottom-nav" aria-label="Основная навигация">
+    <a class="nav-item" data-nav="add" href="#/add">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 5v14M5 12h14"/>
+      </svg>
+      <span>Добавить</span>
+    </a>
+    <a class="nav-item" data-nav="day" href="#/day">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M5 7h14M5 12h14M5 17h9"/>
+      </svg>
+      <span>Лента</span>
+    </a>
+  </nav>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div id="overlay-root"></div>
+
+  <input id="import-file" class="visually-hidden" type="file" accept="application/json,.json" tabindex="-1" aria-hidden="true">
+
+  <noscript>
+    <p class="noscript-note">Для работы Nitka нужен JavaScript. Включи его в настройках браузера.</p>
+  </noscript>
+</body>
+</html>
